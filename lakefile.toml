@@ -1,0 +1,22 @@
+name = "ChebyshevBias"
+defaultTargets = ["ChebyshevBias"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+pp.unicode.fun = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+# Vendored: Zeta23 from https://github.com/anthropics/formal-math (zeta23/, commit db8472ee, Apache-2.0),
+# ported to Lean 4.36.0 and this Mathlib. See NOTICE and vendor/zeta23/README.md.
+[[lean_lib]]
+name = "Zeta23"
+srcDir = "vendor/zeta23"
+
+[[lean_lib]]
+name = "ChebyshevBias"
+globs = ["ChebyshevBias.*"]
